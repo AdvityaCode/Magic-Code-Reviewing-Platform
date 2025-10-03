@@ -18,4 +18,4 @@ Specific questions to think about include the following:
     - If a team member violates the agreement, we will communicate this with Kristina. 
 Each team member should signal their agreement with this contract by adding their name at the bottom.
 
-Abby Michalek, Lilly Marletta
+Abby Michalek, Lilly Marletta, Advitya Singh
