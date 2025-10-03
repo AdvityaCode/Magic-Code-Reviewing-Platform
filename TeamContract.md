@@ -11,11 +11,11 @@ Specific questions to think about include the following:
 * How often and where will we meet?
     - We will meet when needed. Most likely once a week, for every milestone. We will meet in ISEC 070. 
 * How will we make sure that our meetings are productive?
-    - We will make sure our meetings are productive by seting specific goals to accomplish during our meeting. We will assign tasks for each team member to complete outside of our meetings.
+    - We will make sure our meetings are productive by setting specific goals to accomplish during our meeting. We will assign tasks for each team member to complete outside of our meetings.
 * What behaviors do we expect from team members to ensure that the team is productive and reaches its goals and that every member can contribute to their fullest potential?
-    - We expect each team memeber to complete the tasks assigned to them. Communication is highly important. Each team memebr should communicate their progress on their tasks and indicate if they are needing help.
+    - We expect each team member to complete the tasks assigned to them. Communication is highly important. Each team member should communicate their progress on their tasks and indicate if they are needing help.
 * What will we do if some team member violates any agreements in this contract?
     - If a team member violates the agreement, we will communicate this with Kristina. 
 Each team member should signal their agreement with this contract by adding their name at the bottom.
 
-Abby Michalek, Lilly Marletta, Advitya Singh
+Abby Michalek, Lilly Marletta, Advitya Singh, Theo Scola
