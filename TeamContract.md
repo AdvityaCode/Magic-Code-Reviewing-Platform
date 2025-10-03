@@ -17,4 +17,5 @@ Specific questions to think about include the following:
 * What will we do if some team member violates any agreements in this contract?
     - If a team member violates the agreement, we will communicate this with Kristina. 
 Each team member should signal their agreement with this contract by adding their name at the bottom.
-    - Abby Michalek
+
+Abby Michalek, Lilly Marletta
