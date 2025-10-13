@@ -1,0 +1,30 @@
+.homepage-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #f9fafb;
+    border-radius: 12px;
+    font-family: sans-serif;
+  }
+  
+  .homepage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .assignment-button {
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: none;
+  }
+
+  .classes {
+    background-color: #f0f2f5;
+    border-radius: 12px;
+    padding-left: 10px;
+    margin: 5px;
+    
+  }
