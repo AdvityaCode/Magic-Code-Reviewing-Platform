@@ -19,3 +19,17 @@ Specific questions to think about include the following:
 Each team member should signal their agreement with this contract by adding their name at the bottom.
 
 Abby Michalek, Lilly Marletta, Advitya Singh, Theo Scola, Tony Cocchiaro
+
+
+# Sprint Retrospective 10/14/25
+
+* What went well?
+    - We got our work done on time. Everybody agrees. Our presentation of our users stories went went. We worked together as a team to implement our feedback.
+* What didn’t go well?
+    - N/A
+* What have I learned?
+    - It's nice to follow up about assignments in our team group chat. We have found to helpful to remind each other of our assignments.
+* What still puzzles me?
+    - How will we split up the work when it comes time to implement coding?
+* What do we commit to in the next sprint? What will you continue doing? What will you start doing?
+    - We will continue being on time to our group meeting, planning a good meeting time that works for everyone. We will meet more frequently when the assignments get to a larger scope. We will commit to coming to our meetings prepared, with the assignments read through beforehand.
