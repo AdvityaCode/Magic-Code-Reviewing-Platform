@@ -1,1 +1,54 @@
-State Variables:
+State Variables: 
+Assignment View)
+- Assignment
+- group 
+- due date
+- submissions
+
+Comments) (none)
+
+instructorAddAssignmentView)
+- classes
+- formDate
+- loading
+- error
+
+instructorHomePage)
+- classes
+- assignments
+- loading
+- error
+- newClass
+
+Login)
+-email
+
+protectedRoute) (none)
+
+studentHomePage)
+- assignments
+- classes
+- selectedClass
+
+submission/submissionView
+- submission
+- assignment
+- Comments
+- fileContent
+- fileName
+- showAllComments
+- selectedLine
+- newComment
+- selectedLineForComment
+- loading
+- error
+
+submitFile)
+- fileContent
+- fileName
+- assignment
+- isSubmitting
+- error
+
+
+
