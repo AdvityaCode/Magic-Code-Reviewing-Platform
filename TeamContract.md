@@ -33,3 +33,16 @@ Abby Michalek, Lilly Marletta, Advitya Singh, Theo Scola, Tony Cocchiaro
     - How will we split up the work when it comes time to implement coding?
 * What do we commit to in the next sprint? What will you continue doing? What will you start doing?
     - We will continue being on time to our group meeting and planning a good meeting time that works for everyone. We will meet more frequently when the assignments get to a larger scale. We will commit to coming to our meetings prepared, with the assignments read through beforehand.
+
+# Sprint Retrospective 10/21/25
+
+* What went well?
+    - We met on time at the agreed upon date for our meeting. We all worked together to split up tasks and keep each other updated on our progress. 
+* What didn’t go well?
+    - Could have planned meeting time earlier.
+* What have I learned?
+    - We should try to meet earlier to not be under a time crunch with our other commitments.
+* What still puzzles me?
+    - The time frame of the project completion is worrying.
+* What do we commit to in the next sprint? What will you continue doing? What will you start doing?
+    - We will commit to meeting earlier so we have more time to complete the milestone. We will continue to collaborate well as a group during meetings. 
