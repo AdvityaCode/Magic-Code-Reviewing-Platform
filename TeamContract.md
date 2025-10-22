@@ -1,5 +1,8 @@
 # Team Contract
 
+Product Owner: Lilly Marletta 
+Scrum Master: Tony Cocchiaro
+
 Within your group, agree on a group contract that will govern your collaboration. The contract should spell out the behaviors you expect of all group members, as well as procedures for resolving impasses in the group.
 
 Specific questions to think about include the following:
